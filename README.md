@@ -1,6 +1,10 @@
 # Detonate
 
-**Open-source malware analysis sandbox.**
+[![License Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![CI](https://github.com/allsmog/detonate/actions/workflows/ci.yml/badge.svg)](https://github.com/allsmog/detonate/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/allsmog/detonate)](https://github.com/allsmog/detonate/releases)
+
+**Open-source malware analysis sandbox for teams evaluating Cuckoo Sandbox or CAPE alternatives.**
 
 Submit files or URLs, execute them in isolated Docker/QEMU sandboxes, and
 observe behavior in real time: process trees, network traffic, file drops,
@@ -8,6 +12,8 @@ MITRE ATT&CK mapping, YARA and Suricata signals, threat-intel enrichment,
 AI-assisted analysis, and report export.
 
 ![Detonate social preview](docs/social-preview.png)
+
+[Project overview](https://allsmog.github.io/projects/detonate/) · [Quick start](#quick-start)
 
 ## At a glance
 
@@ -55,6 +61,8 @@ AI-assisted analysis, and report export.
 ```
 
 ## Features
+
+[See the Detonate masterclass challenge interface](masterclass/assets/screenshots/challenge-detail.png).
 
 ### Submission & Static Analysis
 - File upload with automatic hashing (SHA256/MD5/SHA1), type detection, MIME identification
