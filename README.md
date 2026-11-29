@@ -15,6 +15,10 @@ AI-assisted analysis, and report export.
 
 [Project overview](https://allsmog.github.io/projects/detonate/) · [Quick start](#quick-start)
 
+![Detonate HTML report for a benign text file showing hashes, file metadata, and an unknown verdict](docs/report-preview.png)
+
+This export shows the report layout for a plain-text sample before dynamic analysis.
+
 ## At a glance
 
 | Area | Details |
